@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Cool Cartoon Page</title>
+
+    <!-- Internal CSS: Written inside the style tag in the head section -->
+    <style>
+        /* Universal Selector: Styles all elements */
+        * {
+            font-family: "Comic Sans MS", "Chalkboard SE", cursive, sans-serif;
+        }
+
+        /* Element Selectors: Styles specific HTML tags */
+        body {
+            background-color: #ffe680;
+            /* Bright yellow background */
+            text-align: center;
+        }
+
+        h1 {
+            color: #ff3300;
+            font-size: 36px;
+        }
+
+        h2 {
+            color: #0066ff;
+            font-size: 28px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        /* ID Selector: Styles one unique card */
+        #cartoon-card {
+            background-color: #ffffff;
+            border: 5px dashed #ff00aa;
+            border-radius: 20px;
+            width: 350px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        /* Class Selector: Styles repeated details */
+        .cartoon-detail {
+            color: #009933;
+            font-weight: bold;
+            background-color: #e6ffe6;
+            padding: 8px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Favourite Cartoon!!</h1>
+
+    <!-- Unique card using the ID selector -->
+    <div id="cartoon-card">
+        <h2>SpongeBob SquarePants</h2>
+
+        <!-- Repeated details using the Class selector -->
+        <p class="cartoon-detail">Lives in: A pineapple under the sea</p>
+        <p class="cartoon-detail">Best Friend: Patrick Star</p>
+        <p class="cartoon-detail">Job: Fry Cook at the Krusty Krab</p>
+
+        <!-- Inline CSS: Using the style attribute directly inside the p tag -->
+        <p style="color: purple; font-size: 20px; font-weight: bold;">
+            He is super funny and loud!
+        </p>
+    </div>
+
+</body>
+
+</html>
