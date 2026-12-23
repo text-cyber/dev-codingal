@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Library Book Donation Form</title>
+</head>
+
+<body>
+
+    <h1>Community Book Drive</h1>
+    <p>Fill out the form below to donate your used books to the school library.</p>
+
+    <form action="#" method="post">
+
+        <!-- Part 1: Donor section with a name, an ID and a date -->
+        <fieldset>
+            <legend>Donor Details</legend>
+
+            <label for="donor-name">Full Name:</label><br>
+            <input type="text" id="donor-name" name="donor_name" placeholder="Enter your name" required><br><br>
+
+            <label for="donor-id">Student / Donor ID:</label><br>
+            <input type="password" id="donor-id" name="donor_id" placeholder="Enter your secret ID" required><br><br>
+
+            <label for="donation-date">Donation Date:</label><br>
+            <input type="date" id="donation-date" name="donation_date" required>
+        </fieldset>
+
+        <br>
+
+        <!-- Part 2: Book section with a category list and a condition choice -->
+        <fieldset>
+            <legend>Book Information</legend>
+
+            <label for="category">Book Category:</label><br>
+            <select id="category" name="category">
+                <option value="fiction">Fiction & Storybooks</option>
+                <option value="science">Science & Technology</option>
+                <option value="history">History & Geography</option>
+                <option value="textbooks">School Textbooks</option>
+                <option value="comics">Comics & Magazines</option>
+            </select><br><br>
+
+            <label>Book Condition:</label><br>
+            <input type="radio" id="like-new" name="condition" value="like-new" checked>
+            <label for="like-new">Like New</label><br>
+
+            <input type="radio" id="good" name="condition" value="good">
+            <label for="good">Good (Minor wear)</label><br>
+
+            <input type="radio" id="fair" name="condition" value="fair">
+            <label for="fair">Fair (Readable, worn cover)</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Part 3: A box for the book title or notes -->
+        <fieldset>
+            <legend>Book Title & Notes</legend>
+
+            <label for="book-notes">Write the book title(s) or any special notes:</label><br>
+            <textarea id="book-notes" name="book_notes" rows="4" cols="40"
+                placeholder="Example: Harry Potter and the Sorcerer's Stone - Hardcover"></textarea>
+        </fieldset>
+
+        <br>
+
+        <!-- Part 4: Drop-off days and a Donate button -->
+        <fieldset>
+            <legend>Drop-Off Schedule</legend>
+
+            <label>Which days can you drop off the books?</label><br>
+            <input type="checkbox" id="mon" name="days" value="Monday">
+            <label for="mon">Monday</label><br>
+
+            <input type="checkbox" id="wed" name="days" value="Wednesday">
+            <label for="wed">Wednesday</label><br>
+
+            <input type="checkbox" id="fri" name="days" value="Friday">
+            <label for="fri">Friday</label><br><br>
+
+            <input type="submit" value="Donate">
+        </fieldset>
+
+    </form>
+
+</body>
+
+</html>
